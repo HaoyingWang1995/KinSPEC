@@ -1,0 +1,60 @@
+{
+  "reconstruction": {
+    "torch": "2.13.0+cu130 (LSAE on CPU)",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit_learn_encoder_serialization": "1.7.2",
+    "scikit_learn_original_molecular_ranking_run": "1.9.0",
+    "ranking": "C++17 with OpenMP. Compare scores in their native precision. Count half credit for AUROC ties and fractional hits at tied Top-K boundary."
+  },
+  "full_pool_training": {
+    "xgboost": "3.0.0",
+    "optuna": "4.9.0",
+    "numpy": "1.26.4",
+    "python": "3.11",
+    "candidates": "PCA and Truncated SVD: 200 Optuna trials each. Gaussian RP: best completed trial (86) at the frozen 95-trial snapshot, 64 complete and 31 pruned. The selected full-pool fit used 8272 rounds."
+  },
+  "VSDS_metrics": {
+    "numpy": "1.26.4",
+    "score_order": "np.argsort(float64_scores)[::-1] within the original rows of each kinase"
+  },
+  "sources": {
+    "KinSPEC": {
+      "code": "https://github.com/HaoyingWang1995/KinSPEC",
+      "license": "Apache-2.0 (repository code)",
+      "data": "https://huggingface.co/datasets/Lumineb/KinSPEC",
+      "model_archives": "https://huggingface.co/Lumineb/KinSPEC"
+    },
+    "ZINC22": {
+      "citation": "Tingle et al., Journal of Chemical Information and Modeling 63, 1166–1176 (2023).",
+      "doi": "10.1021/acs.jcim.2c01253",
+      "source_and_usage_terms": "https://cartblanche22.docking.org/",
+      "access": "Free use. Redistribution of major portions requires the database authors’ permission."
+    },
+    "XGBoost": {
+      "license": "Apache-2.0",
+      "source": "https://github.com/dmlc/xgboost",
+      "citation": "Chen and Guestrin (2016), doi:10.1145/2939672.2939785"
+    },
+    "Optuna": {
+      "license": "MIT",
+      "source": "https://github.com/optuna/optuna",
+      "citation": "Akiba et al. (2019), doi:10.1145/3292500.3330701"
+    },
+    "scikit-learn": {
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/scikit-learn/scikit-learn",
+      "citation": "Pedregosa et al., Journal of Machine Learning Research 12, 2825–2830 (2011)."
+    },
+    "PyTorch": {
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/pytorch/pytorch",
+      "citation": "Paszke et al., Advances in Neural Information Processing Systems 32 (2019)."
+    },
+    "RDKit": {
+      "license": "BSD-3-Clause",
+      "source": "https://github.com/rdkit/rdkit",
+      "use": "Morgan fingerprints; radius 2, 4096 bits, chirality disabled. The original ZINC22 row-alignment audit used RDKit 2026.03.5."
+    }
+  }
+}

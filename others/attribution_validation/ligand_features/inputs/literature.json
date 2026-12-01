@@ -1,0 +1,60 @@
+{
+  "sources": {
+    "Weng": {
+      "doi": "10.3390/ijms23073487",
+      "year": 2022,
+      "figure": "3C",
+      "url": "https://www.mdpi.com/1422-0067/23/7/3487",
+      "graphic": "https://mdpi-res.com/ijms/ijms-23-03487/article_deploy/html/images/ijms-23-03487-g003-550.jpg",
+      "source_observation": "Panel C overlays Pharm2 on gefitinib and erlotinib. Panel B distinguishes one donor, two acceptors and three hydrophobic centers. The source does not provide RDKit training-atom numbers.",
+      "inspected_asset_sha256": "dec8702035f04675b762bbbdc832ebc878e950d74203578be14e336120f64662"
+    },
+    "Wang": {
+      "doi": "10.1371/journal.pone.0128360",
+      "year": 2015,
+      "figure": "2a–d",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0128360",
+      "graphic": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0128360.g002",
+      "source_observation": "Panels a,b and c,d mark the full fused quinazoline in gefitinib and erlotinib, respectively, on the compounds themselves.",
+      "inspected_asset_sha256": "1f17416d5758c76b18717c3507bcf3c5d69d19f6e3e43378aed623befdd05f49"
+    },
+    "Milik": {
+      "doi": "10.1016/j.ejmech.2018.06.011",
+      "year": 2018,
+      "figure": "2–3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29902719/",
+      "graphic": "https://eprints.whiterose.ac.uk/152812/8/Manuscript%20Milik%20et%20al%202018.pdf",
+      "source_observation": "Accepted manuscript p. 6 (PDF page 7). LigandScout diagrams of lapatinib bound to EGFR in 1XKK show the hinge-facing ring nitrogen, two water contacts, four hydrophobic ring regions, a software feature on aryl fluorine and a solvent-exposed amine marker.",
+      "inspected_asset_sha256": "c9c5411ad0fd29a91eae8449731e6e836f1813c90dc23c8c7392d84ec4223003"
+    },
+    "Shukla": {
+      "doi": "10.1021/mp400762h",
+      "year": 2014,
+      "figure": "3a,d",
+      "url": "https://pubs.acs.org/doi/10.1021/mp400762h",
+      "graphic": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4086741.1/mp-2013-00762h_0003.jpg",
+      "source_observation": "Panel a maps PHASE hypothesis AADDRRR.2187 onto nilotinib for BCR–ABL. It labels two acceptors, two donors and three full aromatic rings. Panel d provides 3CS9 structural context.",
+      "inspected_asset_sha256": "9060afb41ddccc2e33fd4bea0d64951dcc710696ae5ca42fe51d09b8dfaec3e5"
+    },
+    "Sanachai": {
+      "doi": "10.1021/acsomega.2c04535",
+      "year": 2022,
+      "figure": "2A, 3 (JAK2 panels)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9494641/",
+      "graphic": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9494641.1/ao2c04535_0002.jpg",
+      "additional_graphic": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9494641.1/ao2c04535_0003.jpg",
+      "source_observation": "Fig. 2A localizes a pyrrole NH donor (E930), a ring nitrogen acceptor (L932), a methyl hydrophobe and a pyrrole-side hydrophobe. Figure 3 summarizes molecular dynamics occurrence of interaction classes. The atom used to represent a hydrophobic center is an atom-mapping choice.",
+      "inspected_asset_sha256": "87d1209595e535ac6c9afd2622a8d8f19a3433df579999c6069ef58e8e945705",
+      "additional_asset_sha256": "6ebb1ff7a4b73020659d92fe6d76109694769f0ac928011ca8a67b8f1b629d0d"
+    },
+    "Fouad": {
+      "doi": "10.1186/s13065-024-01130-5",
+      "year": 2024,
+      "figure": "6b",
+      "url": "https://link.springer.com/article/10.1186/s13065-024-01130-5",
+      "graphic": "https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs13065-024-01130-5/MediaObjects/13065_2024_1130_Fig6_HTML.png",
+      "source_observation": "Fig. 6b assigns F1–F5 on sorafenib bound in the VEGFR2 pharmacophore. The accompanying text identifies the pyridine acceptor, one donor feature associated with the urea NHs, terminal hydrophobic ring, carbonyl acceptor and central aromatic ring.",
+      "inspected_asset_sha256": "b20a34c334ffb273815ebb733e7ac2553bc0587323bbbf18f6a2b66e53e0944a"
+    }
+  }
+}

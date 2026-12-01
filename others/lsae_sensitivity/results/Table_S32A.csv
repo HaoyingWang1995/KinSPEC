@@ -1,0 +1,11 @@
+Configuration,Top 95% dimensions,RMSE,Bit=1 RMSE,Precision,Recall
+Original KinSPEC,417,0.0723,0.3535,0.9566,0.8098
+Sparsity off,122,0.0705,0.3371,0.9898,0.8146
+Sparsity half,404,0.0715,0.3480,0.9629,0.8112
+Sparsity double,431,0.0739,0.3614,0.9447,0.8050
+Decoder balance off,373,0.0721,0.3583,0.9629,0.8074
+Decoder balance half,394,0.0717,0.3557,0.9598,0.8078
+Decoder balance double,417,0.0722,0.3533,0.9527,0.8085
+Specialisation off,928,0.0712,0.3465,0.9885,0.8049
+Specialisation half,425,0.0722,0.3520,0.9591,0.8096
+Specialisation double,379,0.0729,0.3580,0.9518,0.8091

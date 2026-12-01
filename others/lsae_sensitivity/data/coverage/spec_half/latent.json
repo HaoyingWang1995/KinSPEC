@@ -1,0 +1,10 @@
+{
+  "n_chembl": 1915452,
+  "global_D95": 425,
+  "top1_share": 0.015636663883924484,
+  "top500_share": 0.9946174025535583,
+  "top600_share": 0.9962155818939209,
+  "decoder_norm_mean": 5.397604993078858,
+  "decoder_norm_std_population": 0.000724342553281035,
+  "decoder_norm_cv": 0.00013419702890630784
+}

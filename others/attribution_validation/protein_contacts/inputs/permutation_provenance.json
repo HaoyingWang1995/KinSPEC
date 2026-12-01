@@ -1,0 +1,14 @@
+{
+  "source_file": "analyze_conservation.py",
+  "source_sha256": "31bf87f47e86b6657acde6da2c39bcb1df2a198a31c18e245a9b4569f160385a",
+  "source_function": "region_permutation",
+  "original_381_position_scores_file": "positions_381.csv",
+  "original_381_position_scores_sha256": "73a7e0886df0147755b0cb9ffeb6e1038f0465234ba3234fea8d78cd093666d4",
+  "permutations": 100000,
+  "seed": 42,
+  "permutations_per_block": 1000,
+  "region_order": "Lexicographic order of Functional_region in Data S18; positions retain their alignment order within regions.",
+  "sampling": "Uniform draws ranked using NumPy argsort(axis=1); singleton regions are skipped.",
+  "tail": "Inclusive upper tail with 1e-12 tolerance; the top-ten contrast is sign-reversed.",
+  "multiplicity": "Holm correction across the five contact tests."
+}

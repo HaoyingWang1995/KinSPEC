@@ -1,0 +1,37 @@
+{
+  "dataset": "lskiba",
+  "policy": "previous",
+  "rule": "Use the frozen per-row prepared_split values train and val.",
+  "seed_used_here": null,
+  "order": "ascending integer source_row",
+  "train_pool_sha256": "5bceba855533237968dbbfd14f67d38086005c5e367c806dec740ab2bea4b7ec",
+  "generator_sha256": "cbc5f73ddc6519d2edc1674fe16be839d7bdc4c47d27bc044c4bbf6e2ac0352c",
+  "counts": {
+    "inner_train": {
+      "rows": 8147,
+      "inactive": 6704,
+      "active": 1443,
+      "protein_ids": 86
+    },
+    "inner_val": {
+      "rows": 1079,
+      "inactive": 844,
+      "active": 235,
+      "protein_ids": 10
+    }
+  },
+  "overlapping_protein_ids": 0,
+  "inner_val_protein_ids": [
+    12,
+    30,
+    32,
+    43,
+    84,
+    138,
+    139,
+    146,
+    160,
+    190
+  ],
+  "membership_sha256": "eb7536d8543600c4cacbb9035802b2662208b75380b51315171fbebacdfe3f82"
+}

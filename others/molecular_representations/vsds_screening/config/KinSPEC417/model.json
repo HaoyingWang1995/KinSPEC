@@ -1,0 +1,24 @@
+{
+  "dimensions": 617,
+  "num_boost_round": 6972,
+  "model_sha256": "58260a16ce265978930dcdc304933023fcb25a9e01ade936bacbe8b9b29be255",
+  "params": {
+    "objective": "binary:logistic",
+    "eval_metric": "auc",
+    "tree_method": "hist",
+    "device": "cuda",
+    "scale_pos_weight": 14,
+    "learning_rate": 0.022586518295195174,
+    "max_depth": 10,
+    "subsample": 0.8637291377742428,
+    "colsample_bytree": 0.6676572974196741,
+    "lambda": 640.1799512833429,
+    "alpha": 0.07919012406718373,
+    "gamma": 1.1490769558313774,
+    "min_child_weight": 8
+  },
+  "feature_names": "decimal column numbers 0 through 616",
+  "encoder": "CUDA, source row order in batches of 8192",
+  "input_column_order": "417 retained encoder outputs followed by 200 MCA coordinates",
+  "training_entry": "model_training/KinSPEC_full_data_training_MCA_v4.ipynb"
+}

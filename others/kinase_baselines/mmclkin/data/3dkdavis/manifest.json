@@ -1,0 +1,81 @@
+{
+  "dataset": "3dkdavis",
+  "protocol": "new_kinase",
+  "membership": "train_pool = retained frozen train and val, sorted by integer source_row. holdout = retained frozen test in its existing row order. No secondary partition.",
+  "label_rule": "affinity > 6",
+  "membership_before_filtering": {
+    "raw_csv_sha256": "3a2364a88677ee3275009cb304d24675b6ad1845264d60c7aac3bf56c10d3e94",
+    "author_split_script_sha256": "8b46ed71605d77e13454ae76256922816882dcc795dd26ce7af3caee65b04ec4",
+    "release_pairs": 26112,
+    "official_train": 21148,
+    "official_holdout": 4964,
+    "before_target_filtering": {
+      "train": 19040,
+      "test": 4964,
+      "val": 2108
+    },
+    "released_holdout_archive_checked": true
+  },
+  "excluded_rows": {
+    "train_pool": 1224,
+    "holdout": 408,
+    "details": {
+      "path": "excluded.csv.gz",
+      "sha256": "f852d79fcecd7fab7fea899106f6b6ae37e015ebe7b4c5b8fec9cff31b2b973d"
+    }
+  },
+  "target_mapping": {
+    "path": "target_mapping.csv",
+    "sha256": "ecd05e54d1ae10fbaf6f9687bb934ec67e5984a969cb15ff8617c2c89994b848"
+  },
+  "feature_layout": "float32 ligand LSAE columns 0..416 at molecule_index, then float32 pocket MCA columns 417..616 at kinase_index (both indexes zero based)",
+  "features": {
+    "ligand": {
+      "path": "lsae_417.npy",
+      "sha256": "2acff8ea6d5203e8a95c9e6fe5685fdfddabddcd3a3e0dd219728c2a85aded36"
+    },
+    "protein": {
+      "path": "../protein/mca_200.npy",
+      "sha256": "1360b3b30d00bc7ef8beb355630ab4b518c9be9a34cef468d95b0bb350e67a45"
+    },
+    "molecule_lookup": {
+      "path": "molecules.csv.gz",
+      "sha256": "f81106ee9388ace8dacabb4df39de050e5bec5ffd98c18f5094251dfe4d57b83"
+    },
+    "protein_lookup": {
+      "path": "../protein/kinase_reference.csv.gz",
+      "sha256": "d80f6f0c079b04f38103202ffcb8b05b4927363055271083e091f3400bb6af0f"
+    }
+  },
+  "outputs": {
+    "train_pool": {
+      "file": "train_pool.csv.gz",
+      "sha256": "b085e3235b18d0c61b07d195a1a494f47548b22bfe8710af53221e93bedf2624",
+      "source_row_order_sha256": "bfab267e6eb8c5859d18e2bc6166838cd7aca3dbda1e1af5fe1f7cd1207be654",
+      "rows": 19924,
+      "active": 3392,
+      "inactive": 16532,
+      "protein_ids": 293,
+      "kinase_indices": 293,
+      "molecule_indices": 68,
+      "prepared_split_counts": {
+        "train": 17884,
+        "val": 2040
+      }
+    },
+    "holdout": {
+      "file": "holdout.csv.gz",
+      "sha256": "2c16e1c160d40a73aad09cc957ef510fd57eb5e01d12c58828f24e1a73c58543",
+      "source_row_order_sha256": "f103d31cd9743611cdaa803f35081a883d836fbce8a40995c27d8305b3e872c0",
+      "rows": 4556,
+      "active": 707,
+      "inactive": 3849,
+      "protein_ids": 67,
+      "kinase_indices": 67,
+      "molecule_indices": 68,
+      "prepared_split_counts": {
+        "test": 4556
+      }
+    }
+  }
+}

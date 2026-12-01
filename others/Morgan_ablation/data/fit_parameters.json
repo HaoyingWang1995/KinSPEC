@@ -1,0 +1,52 @@
+{
+  "raw Morgan": {
+    "source": "KinSPEC_similarity_band_training_rawmorgan_MCA_2.ipynb",
+    "best_hyperparameters": {
+      "learning_rate": 0.010017244687418981,
+      "max_depth": 10,
+      "subsample": 0.8985945661970409,
+      "colsample_bytree": 0.6867395798879878,
+      "lambda": 15.359275319995383,
+      "alpha": 2.8422135723934066,
+      "gamma": 1.6430113296247666,
+      "min_child_weight": 1
+    },
+    "best_iter": 9369,
+    "max_iter": 20000,
+    "early_stop_rounds": 50,
+    "public_training_entry": "others/Morgan_ablation/Morgan_test/KinSPEC_similarity_band_training_rawmorgan_MCA_2.ipynb",
+    "public_full_pool_entry": "others/Morgan_ablation/Morgan_test/xgboost_optuna_SAE_ready_to_use_484_kinase_4096bit_morgan.ipynb",
+    "fixed_params": {
+      "objective": "binary:logistic",
+      "eval_metric": "auc",
+      "tree_method": "hist",
+      "device": "cuda",
+      "scale_pos_weight": 14
+    }
+  },
+  "LSAE": {
+    "source": "KinSPEC_similarity_band_training_MCA_v4.ipynb",
+    "best_hyperparameters": {
+      "learning_rate": 0.022586518295195174,
+      "max_depth": 10,
+      "subsample": 0.8637291377742428,
+      "colsample_bytree": 0.6676572974196741,
+      "lambda": 640.1799512833429,
+      "alpha": 0.07919012406718373,
+      "gamma": 1.1490769558313774,
+      "min_child_weight": 8
+    },
+    "best_iter": 6972,
+    "max_iter": 20000,
+    "early_stop_rounds": 50,
+    "public_training_entry": "model_training/load_KinSPEC_similarity_band_training_MCA_v4.ipynb",
+    "public_full_pool_entry": "model_training/KinSPEC_full_data_training_MCA_v4.ipynb",
+    "fixed_params": {
+      "objective": "binary:logistic",
+      "eval_metric": "auc",
+      "tree_method": "hist",
+      "device": "cuda",
+      "scale_pos_weight": 14
+    }
+  }
+}

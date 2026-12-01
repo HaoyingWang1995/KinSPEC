@@ -1,0 +1,27 @@
+{
+  "contract": {
+    "search_sha256": "cb1f68c5d530dcfd430f1363041eb89667099cb47f338ab90a7355abe9426392",
+    "stage": "full_pool",
+    "params": {
+      "objective": "binary:logistic",
+      "eval_metric": "auc",
+      "tree_method": "hist",
+      "device": "cuda",
+      "scale_pos_weight": 14,
+      "nthread": 6,
+      "learning_rate": 0.022390392761218354,
+      "max_depth": 10,
+      "subsample": 0.8566555317130877,
+      "colsample_bytree": 0.7010298928088646,
+      "lambda": 0.2591071256984202,
+      "alpha": 103.37424856402045,
+      "gamma": 0.0074946679095289175,
+      "min_child_weight": 7
+    },
+    "best_trial": 163,
+    "num_boost_round": 6888
+  },
+  "n_features": 932,
+  "saved_rounds": 6888,
+  "model_sha256": "9b59ea8725c7e1fdc9a38b15fbd855fc53e24f153c722d8741d3312ef138fb4d"
+}

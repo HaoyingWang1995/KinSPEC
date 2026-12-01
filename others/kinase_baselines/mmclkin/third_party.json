@@ -1,0 +1,40 @@
+{
+  "MMCLKin": {
+    "repository": "https://github.com/Yanara-Tian/MMCLKin",
+    "revision": "22e608142f96ba5611e2cdba574150e980e13f72",
+    "code_license": "MIT",
+    "reference": "Tian et al., Nature Communications (2025), doi:10.1038/s41467-025-65869-8",
+    "checkout": "external/MMCLKin or MMCLKIN_REPO",
+    "assets": {
+      "3dkdavis": {
+        "checkpoint_archive": "https://fca_icdb.mpu.edu.mo/DataResource/database/pkls/3dkdavis_new_kinase_affinity.tar.gz",
+        "features_archive": "https://fca_icdb.mpu.edu.mo/DataResource/database/test_datasets/3dkdavis_new_kinase_affinity.tar.gz",
+        "checkpoint": "external/pkls/3dkdavis_new_kinase_affinity/MMCLKin_DTI_pearson_best.pkl",
+        "features": "external/test_datasets/3dkdavis_new_kinase_affinity",
+        "sha256": "226b221e509b3f6b1f4df5825278784c1df93f27b2c51a92b12bb557c64702bb",
+        "torch": "2.7.1+cu128",
+        "batch_size": 128,
+        "shuffle_seed": 1234
+      },
+      "lskiba": {
+        "checkpoint_archive": "https://fca_icdb.mpu.edu.mo/DataResource/database/pkls/3dkkiba_new_kinase_affinity.tar.gz",
+        "features_archive": "https://fca_icdb.mpu.edu.mo/DataResource/database/test_datasets/3dkkiba_new_kinase_affinity.tar.gz",
+        "checkpoint": "external/pkls/3dkkiba_new_kinase_affinity/MMCLKin_DTI_mse_best.pkl",
+        "features": "external/test_datasets/3dkkiba_new_kinase_affinity",
+        "sha256": "59964349c792582451eddb877c173f90dc49e9599121b587d75ffddcef430a56",
+        "torch": "2.7.1+cu128",
+        "batch_size": 64,
+        "shuffle_seed": 1234
+      }
+    },
+    "software_snapshot": "https://doi.org/10.5281/zenodo.17290773",
+    "data_terms": "The upstream code has an MIT license. The source repository does not identify a separate data or checkpoint license for the linked archives."
+  },
+  "KinSPEC": {
+    "formal_run": "mmclkin_kinspec_cold_kinase_optuna/official_run",
+    "paired_inputs": "evaluation/<dataset>_paired_predictions.csv.gz and evaluation/<dataset>_official_members.csv.gz",
+    "booster": "models/<dataset>/model.json",
+    "screening": "prepare_splits.py applies the frozen assay/domain mapping to the original authors’ kinase cold-start splits; see data/<dataset>/target_mapping.csv for inclusion and exclusion decisions.",
+    "test": "Within each dataset, each two-class protein_id contributes one matched pair. S28 uses the normal-approximation signed-rank test with Pratt zeros and four-comparison Holm correction. AUROC differences preserve ties by subtracting their integer doubled concordance counts before division."
+  }
+}

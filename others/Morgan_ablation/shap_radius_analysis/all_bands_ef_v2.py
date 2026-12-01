@@ -1,33 +1,22 @@
-#!/usr/bin/env python
-# coding: utf-8
-# =====================================================================
-# Panels A/B: raw Morgan (retuned model_2) versus LSAE across six similarity bands
-# Early enrichment on VSDS-VD: 5 folds x 6 bands x 2 representations.
-# =====================================================================
+"""Score the 60 band models on VSDS-VD for Table S9A.
 
-# Resolve defaults from this project's root, independently of the working directory.
-from pathlib import Path as _KSPath
-import sys as _ks_sys
-from functools import partial as _ks_partial
-_ks_start = _KSPath(__file__).resolve().parent
-_ks_root = next((p for p in (_ks_start, *_ks_start.parents) if (p / 'kinspec_paths.py').is_file()), None)
-if _ks_root is None:
-    raise RuntimeError('Cannot locate the KinSPEC project root containing kinspec_paths.py')
-_ks_sys.path.insert(0, str(_ks_root))
-from kinspec_paths import ROOT as KINSPEC_ROOT, project_path as _ks_project_path
-_kp = _ks_partial(_ks_project_path, script_dir='others/Morgan_ablation/shap_radius_analysis')
-
+Run python others/Morgan_ablation/shap_radius_analysis/all_bands_ef_v2.py after downloading
+KinSPEC.tar.gz, Morgan_raw.tar.gz and VSDS_truedecoy_integrated_data_with_protein_seq.csv.
+Uses the online LSAE encoder with 8192 rows per CUDA batch and the published MCA lookup.
+"""
+from pathlib import Path
 import os
 import numpy as np, pandas as pd, xgboost as xgb, torch, torch.nn as nn
 from scipy import stats
 from sklearn.metrics import roc_auc_score
 
-D  = _kp('dataset/')
-FE = _kp('feature_embedding/')
-M_TPL = _kp('model/Morgan_raw/KinSPEC_MCA_training_band_{b}_fold{k}_rawmorgan_model_v4.json')
-L_TPL = _kp('model/KinSPEC/KinSPEC_MCA_training_band_{b}_fold{k}_model_v4.json')
-OUT = _kp('others/Morgan_ablation/shap_radius_analysis/all_bands_v2')
-os.makedirs(OUT, exist_ok=True)
+ROOT = Path(__file__).resolve().parents[3]
+D = ROOT / "dataset"
+FE = ROOT / "feature_embedding"
+M_TPL = str(ROOT / "model/Morgan_raw/KinSPEC_MCA_training_band_{b}_fold{k}_rawmorgan_model_v4.json")
+L_TPL = str(ROOT / "model/KinSPEC/KinSPEC_MCA_training_band_{b}_fold{k}_model_v4.json")
+OUT = Path(__file__).resolve().parents[1] / "reproduced/pooled_band_predictions"
+OUT.mkdir(parents=True,exist_ok=True)
 BANDS = ["10_50", "20_60", "30_70", "40_80", "50_90", "60_100"]
 KEEP_TOP = 417
 FN_M = [str(i) for i in range(4096 + 200)]
@@ -39,18 +28,18 @@ class SAE(nn.Module):
         super().__init__()
         self.encoder = nn.Linear(4096, 1024); self.decoder = nn.Linear(1024, 4096)
 sae = SAE().to(DEV)
-sae.load_state_dict(torch.load(FE+"mol/LSAE_chembl_1900k_full_dataset_v4_model.pt",
+sae.load_state_dict(torch.load(FE / "mol/LSAE_chembl_1900k_full_dataset_v4_model.pt",
                                map_location=DEV, weights_only=True)); sae.eval()
-keep_idx = torch.load(FE+"mol/LSAE_chembl_1900k_full_dataset_v4_topk_of1024d_top99.pt",
+keep_idx = torch.load(FE / "mol/LSAE_chembl_1900k_full_dataset_v4_topk_of1024d_top99.pt",
                       map_location=DEV, weights_only=True).long()[:KEEP_TOP]
 
 print("[load] VSDS ...")
-v = pd.read_csv(D + 'VSDS_truedecoy_integrated_data_with_protein_seq.csv')
+v = pd.read_csv(D / 'VSDS_truedecoy_integrated_data_with_protein_seq.csv')
 fp = np.stack([np.frombuffer(str(s).strip().encode(), dtype=np.uint8) - 48
                for s in v.Morgan]).astype(np.float32)
 y = v.molecule_label.values.astype(np.int8)
-ks = pd.read_csv(FE+"Kinase_test_MCA/MCA_klifs_482_200D_features.csv", skiprows=1, header=None).values
-kf = pd.read_csv(FE+"Kinase_test_MCA/human_482_typical_kinase_1955bit.csv")
+ks = pd.read_csv(FE / "Kinase_test_MCA/MCA_klifs_482_200D_features.csv", skiprows=1, header=None).values
+kf = pd.read_csv(FE / "Kinase_test_MCA/human_482_typical_kinase_1955bit.csv")
 KD = dict(zip(kf.KLIFS.astype(str).str.strip().values, ks))
 kl = np.asarray([KD.get(str(k).strip(), np.zeros(ks.shape[1])) for k in v.KLIFS], dtype=np.float32)
 
@@ -80,7 +69,7 @@ rows = []
 for b in BANDS:
     for k in range(1, 6):
         for tag, tpl, dm in [("morgan", M_TPL, X_M), ("lsae", L_TPL, X_L)]:
-            bo = xgb.Booster(); bo.load_model(tpl.format(b=b, k=k))
+            bo = xgb.Booster(); bo.load_model(tpl.format(b=b, k=k)); bo.set_param({'nthread': 6})
             s = bo.predict(dm)
             rows.append({"band": b, "fold": k, "model": tag,
                          "AUROC": roc_auc_score(y, s), "BEDROC": bedroc(y, s),

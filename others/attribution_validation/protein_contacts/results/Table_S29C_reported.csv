@@ -1,0 +1,6 @@
+Interactioncriterion,Complexes with a match,All matching residues,Hits / residues selected,Expected hits,Raw p-value,Holm corrected p-value
+"Any of the four types, ≤3 Å",32/39,60,7/390,7.22,0.595,1.000
+"Side chain involved, ≤3 Å",14/39,18,5/390,2.20,0.059,0.295
+"Any of the four types, ≤4 Å",39/39,316,24/390,38.05,0.997,1.000
+"Side chain involved, ≤4 Å",39/39,263,20/390,31.69,0.994,1.000
+π–π stacking,7/39,7,1/390,0.83,0.586,1.000

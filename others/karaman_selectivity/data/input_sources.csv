@@ -1,0 +1,5 @@
+packaged_file,source_file,source_sha256,description
+karaman_selectivity/data/affinity_panel.csv.gz,Karaman_10_50_filtered_withseq_TableS2_corrected.csv,d008866ac2485c17dcf4f7abaf607da6c6ea5d00efc055cdf99e8e8c4f9b754d,"Drug, UniProt ID and experimental Kd (nM). Row identifiers preserve the two reported ranking orders."
+karaman_selectivity/data/figure5_scores.csv.gz,pair_scores.csv.gz,ca5aff5c89ce29d4b83ea77cf39492f230876dbec06a7ec144312214399c3efb,Continuous scores in original pair order. Five folds for each CV method and one LTS score.
+karaman_selectivity/data/full_pool_scores.csv.gz,s17_pair_scores.csv.gz,e8bf6f20c53392858d9f80caf4e673906368cd2d6b8e691e9a9d1239a4cfebc8,"Full-pool MCA and Raw PSM scores, joined to the same Kd panel by drug and UniProt ID."
+karaman_selectivity/data/activity_prior.csv,training_target_activity_rates.csv,171cf0830dd05af238bf0d1ed097f6f6347d1640154432f18b46363ccfed6149,The 269 observed training-target rates used in the Karaman comparison. Unobserved targets have no training prior.

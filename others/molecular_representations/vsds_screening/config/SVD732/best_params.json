@@ -1,0 +1,33 @@
+{
+  "best_params": {
+    "learning_rate": 0.022390392761218354,
+    "max_depth": 10,
+    "subsample": 0.8566555317130877,
+    "colsample_bytree": 0.7010298928088646,
+    "lambda": 0.2591071256984202,
+    "alpha": 103.37424856402045,
+    "gamma": 0.0074946679095289175,
+    "min_child_weight": 7
+  },
+  "cv_auroc": 0.968783316003216,
+  "final_rounds": 6888,
+  "best_trial": 163,
+  "best_fold_aurocs": [
+    0.9683501363203731,
+    0.9693114278250643,
+    0.9693055305274547,
+    0.9686465086301242,
+    0.9684063607654623
+  ],
+  "best_fold_rounds": [
+    7297,
+    7163,
+    6553,
+    6145,
+    7282
+  ],
+  "n_trials": 200,
+  "n_completed": 150,
+  "n_pruned": 50,
+  "training_contract_sha256": "cb1f68c5d530dcfd430f1363041eb89667099cb47f338ab90a7355abe9426392"
+}

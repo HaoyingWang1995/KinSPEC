@@ -1,0 +1,13 @@
+Test set,Model,Pooled,Kinase mean,Kinase median
+"KIBA seen target, original",Original PSICHIC,1.830,1.398,1.209
+"KIBA seen target, original",Domain PSICHIC,1.844,1.497,1.251
+"KIBA seen target, original",KinSPEC,2.497,1.963,1.605
+"KIBA seen target,LUDe",Original PSICHIC,4.162,4.137,3.976
+"KIBA seen target,LUDe",Domain PSICHIC,4.347,4.616,4.234
+"KIBA seen target,LUDe",KinSPEC,11.140,8.168,7.216
+"KIBA unseen target, original",Original PSICHIC,2.041,2.323,1.888
+"KIBA unseen target, original",Domain PSICHIC,2.088,2.171,2.145
+"KIBA unseen target, original",KinSPEC,2.182,2.138,2.243
+"KIBA unseen target, LUDe",Original PSICHIC,6.194,6.208,6.512
+"KIBA unseen target, LUDe",Domain PSICHIC,6.802,6.070,5.806
+"KIBA unseen target, LUDe",KinSPEC,8.555,7.108,6.537

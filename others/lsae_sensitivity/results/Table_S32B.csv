@@ -1,0 +1,11 @@
+Configuration,Pooled AUROC,Pooled EF0.5%,Pooled EF1%,Median per-kinase AUROC,Median per-kinase EF1%,Median per-kinase EF5%
+Original KinSPEC,0.6567,7.5286,5.6768,0.6639,1.2104,1.8226
+Sparsity off,0.6352,7.0267,4.9255,0.6774,3.6203,2.3535
+Sparsity half,0.6462,6.6921,5.7603,0.6447,2.5834,1.8861
+Sparsity double,0.6384,6.5248,5.0090,0.6577,3.9250,1.3748
+Decoder balance off,0.6513,6.0229,5.2594,0.6862,2.1153,1.7592
+Decoder balance half,0.6376,6.8594,5.7603,0.6456,1.6884,2.2821
+Decoder balance double,0.6457,7.1940,5.5098,0.6598,3.9250,2.1314
+Specialisation off,0.6358,7.3613,5.9273,0.6637,2.3404,1.3498
+Specialisation half,0.6478,7.8632,5.8438,0.6807,1.8730,1.8271
+Specialisation double,0.6377,8.6997,5.9273,0.6395,0.0000,1.0543

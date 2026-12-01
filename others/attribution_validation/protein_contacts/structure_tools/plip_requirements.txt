@@ -1,0 +1,7 @@
+gemmi==0.7.3
+lxml==5.4.0
+numpy==1.26.4
+openbabel==3.2.0
+pillow==13.0.0
+plip==3.0.1
+rdkit==2025.3.6

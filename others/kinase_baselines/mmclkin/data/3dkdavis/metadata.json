@@ -1,0 +1,57 @@
+{
+  "dataset": "3dkdavis",
+  "policy": "previous",
+  "rule": "Use the frozen per-row prepared_split values train and val.",
+  "seed_used_here": null,
+  "order": "ascending integer source_row",
+  "train_pool_sha256": "b085e3235b18d0c61b07d195a1a494f47548b22bfe8710af53221e93bedf2624",
+  "generator_sha256": "cbc5f73ddc6519d2edc1674fe16be839d7bdc4c47d27bc044c4bbf6e2ac0352c",
+  "counts": {
+    "inner_train": {
+      "rows": 17884,
+      "active": 2998,
+      "inactive": 14886,
+      "protein_ids": 263
+    },
+    "inner_val": {
+      "rows": 2040,
+      "active": 394,
+      "inactive": 1646,
+      "protein_ids": 30
+    }
+  },
+  "overlapping_protein_ids": 0,
+  "inner_val_protein_ids": [
+    40,
+    54,
+    103,
+    108,
+    122,
+    126,
+    132,
+    137,
+    158,
+    175,
+    178,
+    197,
+    199,
+    201,
+    205,
+    231,
+    251,
+    281,
+    283,
+    291,
+    295,
+    309,
+    329,
+    336,
+    340,
+    348,
+    352,
+    359,
+    381,
+    383
+  ],
+  "membership_sha256": "7713d05adf7f5ced77e232f9ebaf39e1199beee07b10a71b40feca01ec3512c5"
+}

@@ -1,0 +1,3 @@
+Distance cutoff,Residues counted,Backbone only,Side chain only,Both backbone and side chain
+≤3 Å,60,42,18,0
+≤4 Å,316,53,252,11

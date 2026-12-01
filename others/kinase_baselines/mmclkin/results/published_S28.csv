@@ -1,0 +1,5 @@
+Dataset,Metric,MMCLKin pooled,KinSPEC pooled,MMCLKin per-kinase median,KinSPEC per-kinase median,Raw p-value,Holm p-value
+3DKDavis,AUROC,0.9076,0.9167,0.9478,0.9479,0.8784,1.000
+3DKDavis,EF1%,6.16,6.30,6.80,6.80,0.7365,1.000
+LSKIBA,AUROC,0.7937,0.8112,0.8420,0.8484,0.7936,1.000
+LSKIBA,EF1%,4.99,4.75,4.39,5.17,0.5642,1.000

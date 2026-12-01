@@ -1,0 +1,4 @@
+filename,sha256,content
+zinc_morgan.csv,894eb78da162783c1825bd4ed372b2e7b3cb015f9a63972537a0a80eef93f6e2,Primary 4096-character bitstrings in original row order
+LSAE_mol_test_ZINC_1000k_random.txt,fe5bcf511752c3cad33a24c81390749faf89bb86ff8e10d54afc848c941b44b9,"Original tranche, zincid and SMILES in one-to-one row order"
+packed.npy,5d1d0f94a1a365b9a08b6af0a45d17283dafd88621e66657465a313aba909f33,"Derived NumPy uint8 array, 1000000 by 512, big-endian packbits"

@@ -1,0 +1,682 @@
+[
+  {
+    "pdb": "3zrm",
+    "chain": "A",
+    "kinase_ID": 238,
+    "species": "Human",
+    "pocket": "KVIGNGSFGVVYQVAIKKVFKNRELQIMRKLDCNIVRLRYFNLVLDYVP_ETVYRVARHYIHSFGICHRDIKPQNLLLLCDFGSA",
+    "missing_residues": 0,
+    "resolution": 2.49,
+    "structure_ID": 648
+  },
+  {
+    "pdb": "3zrm",
+    "chain": "A",
+    "kinase_ID": 238,
+    "species": "Human",
+    "pocket": "KVIGNGSFGVVYQVAIKKVFKNRELQIMRKLDCNIVRLRYFNLVLDYVP_ETVY_VARHYIHSFGICHRDIKPQNLLLLCDFGSA",
+    "missing_residues": 1,
+    "resolution": 2.49,
+    "structure_ID": 724
+  },
+  {
+    "pdb": "3zrm",
+    "chain": "A",
+    "kinase_ID": 238,
+    "species": "Human",
+    "pocket": "KVIGNGSFGVVYQVAIKKVFKNRELQIMRKLDCNIVRLRYFNLVLDYVP_ETVYRVARHYIHSFGICHRDIKPQNLLLLCDFGSA",
+    "missing_residues": 0,
+    "resolution": 2.49,
+    "structure_ID": 751
+  },
+  {
+    "pdb": "3lq8",
+    "chain": "A",
+    "kinase_ID": 446,
+    "species": "Human",
+    "pocket": "EVIGRGHFGCVYHCAVKSLQFLTEGIIMKDFSPNVLSLLGILVVLPYMKHGDLRNFIRNYLASKKFVHRDLAARNCMLVADFGLA",
+    "missing_residues": 0,
+    "resolution": 2.02,
+    "structure_ID": 2998
+  },
+  {
+    "pdb": "3lq8",
+    "chain": "A",
+    "kinase_ID": 446,
+    "species": "Human",
+    "pocket": "EVIGRGHFGCVYHCAVKSLQFLTEGIIMKDFSPNVLSLLGILVVLPYMKHGDLRNFIRNYLASKKFVHRDLAARNCMLVADFGLA",
+    "missing_residues": 0,
+    "resolution": 2.02,
+    "structure_ID": 2964
+  },
+  {
+    "pdb": "4u7z",
+    "chain": "A",
+    "kinase_ID": 383,
+    "species": "Human",
+    "pocket": "SELGAGNGGVVFKMARKLIQIIRELQVLHECNPYIVGFYGASICMEHMDGGSLDQVLKKLREKHKIMHRDVKPSNILVLCDFGVS",
+    "missing_residues": 0,
+    "resolution": 2.81,
+    "structure_ID": 3297
+  },
+  {
+    "pdb": "2zb1",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVG__AYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG_ADLNNIVKCYIHSADIIHRDLKPSNLAVILDFGL_",
+    "missing_residues": 3,
+    "resolution": 2.5,
+    "structure_ID": 5103
+  },
+  {
+    "pdb": "2zb1",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVG__AYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG_ADLNNIVKCYIHSADIIHRDLKPSNLAVILDFGL_",
+    "missing_residues": 3,
+    "resolution": 2.5,
+    "structure_ID": 5038
+  },
+  {
+    "pdb": "3zsg",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVGSGAYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG_ADLNNIVKCYIHSADIIHRDLKPSNLAVILDFGLA",
+    "missing_residues": 0,
+    "resolution": 1.89,
+    "structure_ID": 5033
+  },
+  {
+    "pdb": "3zsg",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVGSGAYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG_ADLNNIVKCYIHSADIIHRDLKPSNLAVILDFGLA",
+    "missing_residues": 0,
+    "resolution": 1.89,
+    "structure_ID": 5098
+  },
+  {
+    "pdb": "2x81",
+    "chain": "A",
+    "kinase_ID": 259,
+    "species": "Human",
+    "pocket": "RPLG___FGNVYLLALKVLQLRREVEIQSHLRPNILRLYGYYLILEYAPLGTVYRELQKYCHSKRVIHRDIKPENLLLIA_____",
+    "missing_residues": 8,
+    "resolution": 2.91,
+    "structure_ID": 1966
+  },
+  {
+    "pdb": "3d83",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVGSGAYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG_ADLNNIVKCYIHSADIIHRDLKPSNLAVILDFGLA",
+    "missing_residues": 0,
+    "resolution": 1.9,
+    "structure_ID": 5028
+  },
+  {
+    "pdb": "2zb0",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVGSGAYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG_ADLNNIVKCYIHSADIIHRDLKPSNLAVILDFGLA",
+    "missing_residues": 0,
+    "resolution": 2.1,
+    "structure_ID": 5099
+  },
+  {
+    "pdb": "5iso",
+    "chain": "C",
+    "kinase_ID": 118,
+    "species": "Human",
+    "pocket": "DTLGVGTFGKVKIVAVKILKIKREIQNLKLFRPHIIKLYQVFMVMEYVSGGELFDYICKYCHRHMVVHRDLKPENVLLIADFGLS",
+    "missing_residues": 0,
+    "resolution": 2.63,
+    "structure_ID": 7980
+  },
+  {
+    "pdb": "5iso",
+    "chain": "A",
+    "kinase_ID": 118,
+    "species": "Human",
+    "pocket": "DTLGVGTFGKVKIVAVKILKIKREIQNLKLFRPHIIKLYQVFMVMEYVSGGELFDYICKYCHRHMVVHRDLKPENVLLIADFGLS",
+    "missing_residues": 0,
+    "resolution": 2.63,
+    "structure_ID": 7981
+  },
+  {
+    "pdb": "5ezv",
+    "chain": "A",
+    "kinase_ID": 118,
+    "species": "Human",
+    "pocket": "DTLGVGTFGKVKIVAVKILKIKREIQNLKLFRPHIIKLYQVFMVMEYVSGGELFDYICKYCHRHMVVHRDLKPENVLLIADFGLS",
+    "missing_residues": 0,
+    "resolution": 2.99,
+    "structure_ID": 6424
+  },
+  {
+    "pdb": "5ezv",
+    "chain": "C",
+    "kinase_ID": 118,
+    "species": "Human",
+    "pocket": "DTLGVGTFGKVKIVAVKILKIKREIQNLKLFRPHIIKLYQVFMVMEYVSGGELFDYICKYCHRHMVVHRDLKPENVLLIADFGLS",
+    "missing_residues": 0,
+    "resolution": 2.99,
+    "structure_ID": 6426
+  },
+  {
+    "pdb": "3zew",
+    "chain": "A",
+    "kinase_ID": 420,
+    "species": "Human",
+    "pocket": "EVIGAGEFGEVCRVAIKTLEFLSEASIMGQFEPNIIRLEGVMILTEFMENGALDSFLRLYLAEMSYVHRDLAARNILVVSDFGLS",
+    "missing_residues": 0,
+    "resolution": 2.5,
+    "structure_ID": 377
+  },
+  {
+    "pdb": "3zew",
+    "chain": "A",
+    "kinase_ID": 420,
+    "species": "Human",
+    "pocket": "EVIGAGEFGEVCRVAIKTLEFLSEASIMGQFEPNIIRLEGVMILTEFMENGALDSFLRLYLAEMSYVHRDLAARNILVVSDFGLS",
+    "missing_residues": 0,
+    "resolution": 2.5,
+    "structure_ID": 373
+  },
+  {
+    "pdb": "4qmy",
+    "chain": "A",
+    "kinase_ID": 380,
+    "species": "Human",
+    "pocket": "EKIGKGSFGEVFKVAIKIIDIQQEITVLSQCDPYVTKYYGSWIIMEYLGGGSALDLLEPYLHSEKKIHRDIKAANVLLLADFGVA",
+    "missing_residues": 0,
+    "resolution": 1.88,
+    "structure_ID": 5592
+  },
+  {
+    "pdb": "1x8b",
+    "chain": "A",
+    "kinase_ID": 333,
+    "species": "Human",
+    "pocket": "EKIGSGEFGSVFKYAIKRSNALREVYAHAVLGSHVVRYFSALIQNEYCNGGSLADAISEYIHSMSLVHMDIKPSNIFIIGDLGHV",
+    "missing_residues": 0,
+    "resolution": 1.81,
+    "structure_ID": 209
+  },
+  {
+    "pdb": "4ebv",
+    "chain": "A",
+    "kinase_ID": 425,
+    "species": "Human",
+    "pocket": "RCIGEGQFGDVHQVAIKTCKFLQEALTMRQFDPHIVKLIGVWIIMELCTGELR__SFLQYLESKRFVHRDIAARNVLVLGDFGL_",
+    "missing_residues": 3,
+    "resolution": 1.67,
+    "structure_ID": 237
+  },
+  {
+    "pdb": "4ebv",
+    "chain": "A",
+    "kinase_ID": 425,
+    "species": "Human",
+    "pocket": "RCIGEGQFGDVHQVAIKTCKFLQEALTMRQFDPHIVKLIGVWIIMELCTLGELRSFLQVYLESKRFVHRDIAARNVLVLGDFGL_",
+    "missing_residues": 1,
+    "resolution": 0,
+    "structure_ID": 231
+  },
+  {
+    "pdb": "4ebv",
+    "chain": "A",
+    "kinase_ID": 425,
+    "species": "Human",
+    "pocket": "RCIGEGQFGDVHQVAIKTCKFLQEALTMRQFDPHIVKLIGVWIIMELCTLGELRSFLQVYLESKRFVHRDIAARNVLVLGDFGL_",
+    "missing_residues": 1,
+    "resolution": 0,
+    "structure_ID": 224
+  },
+  {
+    "pdb": "2zdt",
+    "chain": "A",
+    "kinase_ID": 247,
+    "species": "Human",
+    "pocket": "KPIGSGAQGIVCAVAIKKLRAYRELVLMKCVNKNIISLLNVYLVMELMD_ANLCQVIQMHLHSAGIIHRDLKPSNIVVILDFGLA",
+    "missing_residues": 0,
+    "resolution": 2,
+    "structure_ID": 3421
+  },
+  {
+    "pdb": "2zdt",
+    "chain": "A",
+    "kinase_ID": 247,
+    "species": "Human",
+    "pocket": "KPIGSGAQGIVCAVAIKKLRAYRELVLMKCVNKNIISLLNVYLVMELMD_ANLCQVIQMHLHSAGIIHRDLKPSNIVVILDFGLA",
+    "missing_residues": 0,
+    "resolution": 2,
+    "structure_ID": 3424
+  },
+  {
+    "pdb": "3zbf",
+    "chain": "A",
+    "kinase_ID": 458,
+    "species": "Human",
+    "pocket": "LLLGSG___EVYEVAVKTLEFLKEAHLMSKFNPNILKQLGVYIILELMEGGDLLTYLRKYLERMHFIHRDLAARNCLVIGDFGLA",
+    "missing_residues": 3,
+    "resolution": 2.2,
+    "structure_ID": 197
+  },
+  {
+    "pdb": "3gvu",
+    "chain": "A",
+    "kinase_ID": 393,
+    "species": "Human",
+    "pocket": "HKLGGGQYGEVYVVAVKTLEFLKEAAVMKEIKPNLVQLLGVYIVTEYMPYGNLLDYLREYLEKKNFIHRDLAARNCLVVADFGLS",
+    "missing_residues": 0,
+    "resolution": 2.05,
+    "structure_ID": 109
+  },
+  {
+    "pdb": "3gvu",
+    "chain": "A",
+    "kinase_ID": 393,
+    "species": "Human",
+    "pocket": "HKLGGGQYGEVYVVAVKTLEFLKEAAVMKEIKPNLVQLLGVYIVTEYMPYGNLLDYLREYLEKKNFIHRDLAARNCLVVADFGLS",
+    "missing_residues": 0,
+    "resolution": 2.05,
+    "structure_ID": 117
+  },
+  {
+    "pdb": "1uwh",
+    "chain": "A",
+    "kinase_ID": 509,
+    "species": "Human",
+    "pocket": "QRIGSGSFGTVYKVAVKMLAFKNEVGVLRKTRVNILLFMGYAIVTQWCEGSSLYHHLHIYLHAKSIIHRDLKSNNIFLIGDFGLA",
+    "missing_residues": 0,
+    "resolution": 0,
+    "structure_ID": 3127
+  },
+  {
+    "pdb": "9cj4",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVGSGAYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG____NNI__CYIHSADIIHRDLKPSNLAVILDFGLA",
+    "missing_residues": 5,
+    "resolution": 1.8,
+    "structure_ID": 15703
+  },
+  {
+    "pdb": "9cj4",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVGSGAYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG____NNI__CYIHSADIIHRDLKPSNLAVILDFGLA",
+    "missing_residues": 5,
+    "resolution": 1.8,
+    "structure_ID": 15706
+  },
+  {
+    "pdb": "9cj4",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVGSGAYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG____NNI__CYIHSADIIHRDLKPSNLAVILDFGLA",
+    "missing_residues": 5,
+    "resolution": 1.8,
+    "structure_ID": 15704
+  },
+  {
+    "pdb": "3fqs",
+    "chain": "A",
+    "kinase_ID": 470,
+    "species": "Human",
+    "pocket": "KELGSGNFGTVKKVAVKILELLAEANVMQQLDPYIVRMIGIMLVMEMAELGPLNKYLQQYLEESNFVHRDLAARNVLLISDFGLS",
+    "missing_residues": 0,
+    "resolution": 2.1,
+    "structure_ID": 1169
+  },
+  {
+    "pdb": "3fqs",
+    "chain": "A",
+    "kinase_ID": 470,
+    "species": "Human",
+    "pocket": "KELGSGNFGTVKKVAVKILELLAEANVMQQLDPYIVRMIGIMLVMEMAELGPLNKYLQQYLEESNFVHRDLAARNVLLISDFGLS",
+    "missing_residues": 0,
+    "resolution": 2.1,
+    "structure_ID": 1202
+  },
+  {
+    "pdb": "3piy",
+    "chain": "A",
+    "kinase_ID": 473,
+    "species": "Human",
+    "pocket": "KELGTGQFGVVKYVAIKMIEFIEEAKVMMNLSEKLVQLYGVFIITEYMANGCLLNYLREYLESKQFLHRDLAARNCLVVSDFGLS",
+    "missing_residues": 0,
+    "resolution": 2.55,
+    "structure_ID": 2909
+  },
+  {
+    "pdb": "5d1j",
+    "chain": "A",
+    "kinase_ID": 198,
+    "species": "Human",
+    "pocket": "EKIGE__YGVVYKVALKK___IREISLLKELNPNIVKLLDVYLVFEFLH_QDLKKFMDAFCHSHRVLHRDLKPQNLLILADF___",
+    "missing_residues": 8,
+    "resolution": 1.8,
+    "structure_ID": 4058
+  },
+  {
+    "pdb": "2vu3",
+    "chain": "A",
+    "kinase_ID": 198,
+    "species": "Human",
+    "pocket": "EKIGEGTYGVVYKVALKKITAIREISLLKELNPNIVKLLDVYLVFEFLH_QDLKKFMDAFCHSHRVLHRDLKPQNLLILADFG__",
+    "missing_residues": 2,
+    "resolution": 1.85,
+    "structure_ID": 3884
+  },
+  {
+    "pdb": "2vu3",
+    "chain": "A",
+    "kinase_ID": 198,
+    "species": "Human",
+    "pocket": "EKIGEGTYGVVYKVALKKITAIREISLLKELNPNIVKLLDVYLVFEFLH_QDLKKFMDAFCHSHRVLHRDLKPQNLLILADFG__",
+    "missing_residues": 2,
+    "resolution": 1.85,
+    "structure_ID": 4582
+  },
+  {
+    "pdb": "7akg",
+    "chain": "A",
+    "kinase_ID": 143,
+    "species": "Human",
+    "pocket": "KELGRGKFAVVRQYAAKFLEILHEIAVLELAKPRVINLHEVILILEYAAGGEIFSLCLPYLHQNNIVHLDLKPQNILLIVDFGMS",
+    "missing_residues": 0,
+    "resolution": 2.08,
+    "structure_ID": 13004
+  },
+  {
+    "pdb": "7akg",
+    "chain": "A",
+    "kinase_ID": 143,
+    "species": "Human",
+    "pocket": "KELGRGKFAVVRQYAAKFLEILHEIAVLELAKPRVINLHEVILILEYAAGGEIFSLCLPYLHQNNIVHLDLKPQNILLIVDFGMS",
+    "missing_residues": 0,
+    "resolution": 2.08,
+    "structure_ID": 13005
+  },
+  {
+    "pdb": "5owq",
+    "chain": "A",
+    "kinase_ID": 373,
+    "species": "Human",
+    "pocket": "GELGDGAFGKVYKAAAKVIDYIVEIEILATCDPYIVKLLGAWIMIEFCPGGAVDAIMLEFLHSKRIIHRDLKAGNVLMLAD____",
+    "missing_residues": 4,
+    "resolution": 2.7,
+    "structure_ID": 8385
+  },
+  {
+    "pdb": "5owq",
+    "chain": "A",
+    "kinase_ID": 373,
+    "species": "Human",
+    "pocket": "GELGDGAFGKVYKAAAKVIDYIVEIEILATCDPYIVKLLGAWIMIEFCPGGAVDAIMLEFLHSKRIIHRDLKAGNVLMLAD____",
+    "missing_residues": 4,
+    "resolution": 2.7,
+    "structure_ID": 8386
+  },
+  {
+    "pdb": "4tyi",
+    "chain": "A",
+    "kinase_ID": 431,
+    "species": "Human",
+    "pocket": "KPLGEGCFGQVVRVAVKMLDLVSEMEVMKLIGKNIINLLGVYVIVECAAKGNLREFLRAYLESRKCIHRDLAARNVLVIADFGLA",
+    "missing_residues": 0,
+    "resolution": 3.4,
+    "structure_ID": 926
+  },
+  {
+    "pdb": "2zb0",
+    "chain": "A",
+    "kinase_ID": 249,
+    "species": "Human",
+    "pocket": "SPVGSGAYGSVCAVAVKKLRTYRELRLLKHMKENVIGLLDVYLVTHLMG_ADLNNIVKCYIHSADIIHRDLKPSNLAVILDFGLA",
+    "missing_residues": 0,
+    "resolution": 2.1,
+    "structure_ID": 5147
+  },
+  {
+    "pdb": "3fzr",
+    "chain": "A",
+    "kinase_ID": 424,
+    "species": "Human",
+    "pocket": "RILGEGFFGEVYEVAVKTCKFMSEAVIMKNLDPHIVKLIGIWIIMELYPYGELGHYLERYLESINCVHRDIAVRNILVLGDFGLS",
+    "missing_residues": 0,
+    "resolution": 2.7,
+    "structure_ID": 87
+  },
+  {
+    "pdb": "3nun",
+    "chain": "A",
+    "kinase_ID": 27,
+    "species": "Human",
+    "pocket": "KILGEGSFSTVVLYAIKILYVTRERDVMSRLDPFFVKLYFTYFGLSYAKNGELLKYIRKYLHGKGIIHRDLKPENILLITDFGTA",
+    "missing_residues": 0,
+    "resolution": 2.2,
+    "structure_ID": 3216
+  },
+  {
+    "pdb": "3nun",
+    "chain": "A",
+    "kinase_ID": 27,
+    "species": "Human",
+    "pocket": "KILGEGSFSTVVLYAIKILYVTRERDVMSRLDPFFVKLYFTYFGLSYAKNGELLKYIRKYLHGKGIIHRDLKPENILLITDFGTA",
+    "missing_residues": 0,
+    "resolution": 2.2,
+    "structure_ID": 3183
+  },
+  {
+    "pdb": "3qfv",
+    "chain": "A",
+    "kinase_ID": 7,
+    "species": "Human",
+    "pocket": "KVIGRGAFGEVAVYAMKILCFREERDVLVNGDQWITALHYAYLVMDYYVGGDLLTLLSKSIHQLHYVHRDIKPDNVLLLADFGSC",
+    "missing_residues": 0,
+    "resolution": 2.65,
+    "structure_ID": 4860
+  },
+  {
+    "pdb": "3vw6",
+    "chain": "A",
+    "kinase_ID": 345,
+    "species": "Human",
+    "pocket": "VVLGKGTYGIVYAIAIKEIPLHEEIALHKHLKKNIVQYLGSKIFMEQVPGGSLSALLRSYLHDNQIVHRDIKGDNVLIISDFGTS",
+    "missing_residues": 0,
+    "resolution": 2.4,
+    "structure_ID": 4747
+  },
+  {
+    "pdb": "3vw6",
+    "chain": "A",
+    "kinase_ID": 345,
+    "species": "Human",
+    "pocket": "VVLGKGTYGIVYAIAIKEIPLHEEIALHKHLKKNIVQYLGSKIFMEQVPGGSLSALLRSYLHDNQIVHRDIKGDNVLIISDFGTS",
+    "missing_residues": 0,
+    "resolution": 2.4,
+    "structure_ID": 4752
+  },
+  {
+    "pdb": "2i40",
+    "chain": "A",
+    "kinase_ID": 198,
+    "species": "Human",
+    "pocket": "EKIGEGTYGVVYKVALKKITAIREISLLKELNPNIVKLLDVYLVFEFLH_QDLKKFMDAFCHSHRVLHRDLKPQNLLILADFGLA",
+    "missing_residues": 0,
+    "resolution": 2.8,
+    "structure_ID": 4363
+  },
+  {
+    "pdb": "2i40",
+    "chain": "A",
+    "kinase_ID": 198,
+    "species": "Human",
+    "pocket": "EKIGEGTYGVVYKVALKKITAIREISLLKELNPNIVKLLDVYLVFEFLH_QDLKKFMDAFCHSHRVLHRDLKPQNLLILADFGLA",
+    "missing_residues": 0,
+    "resolution": 2.8,
+    "structure_ID": 4470
+  },
+  {
+    "pdb": "4g5j",
+    "chain": "A",
+    "kinase_ID": 406,
+    "species": "Human",
+    "pocket": "KVLGS____TVYKVAIKE_EILDEAYVMASVDPHVCRLLGIQLITQLMPFGCLLDYVREYLEDRRLVHRDLAARNVLVITDFGLA",
+    "missing_residues": 5,
+    "resolution": 2.8,
+    "structure_ID": 794
+  },
+  {
+    "pdb": "4g5j",
+    "chain": "A",
+    "kinase_ID": 406,
+    "species": "Human",
+    "pocket": "KVLGS____TVYKVAIKE_EILDEAYVMASVDPHVCRLLGIQLITQLMPFGCLLDYVREYLEDRRLVHRDLAARNVLVITDFGLA",
+    "missing_residues": 5,
+    "resolution": 2.8,
+    "structure_ID": 852
+  },
+  {
+    "pdb": "3zc5",
+    "chain": "A",
+    "kinase_ID": 446,
+    "species": "Human",
+    "pocket": "EVIGRGHFGCVYHCAVKSLQFLTEGIIMKDFSPNVLSLLGILVVLPYMKHGDLRNFIRNYLASKKFVHRDLAARNCMLVADFGLA",
+    "missing_residues": 0,
+    "resolution": 2.2,
+    "structure_ID": 3003
+  },
+  {
+    "pdb": "6jok",
+    "chain": "A",
+    "kinase_ID": 452,
+    "species": "Human",
+    "pocket": "RVLGSGAFGKVVEVAVKMLALMSELKIMTHLGLNIVNLLGAYIITEYCFYGDLVNYLHKFLASKNCVHRDLAARNVLLICDFGLA",
+    "missing_residues": 0,
+    "resolution": 3.8,
+    "structure_ID": 12105
+  },
+  {
+    "pdb": "4ks8",
+    "chain": "A",
+    "kinase_ID": 371,
+    "species": "Human",
+    "pocket": "VKIGEGSTGIVCLVAVKMMLLFNEVVIMRDYQFNVVEMYKSWVLMEFLQGGALTDIVSQYLHAQGVIHRDIKSDSILLLSDFGFC",
+    "missing_residues": 0,
+    "resolution": 1.95,
+    "structure_ID": 4683
+  },
+  {
+    "pdb": "4ks8",
+    "chain": "A",
+    "kinase_ID": 371,
+    "species": "Human",
+    "pocket": "VKIGEGSTGIVCLVAVKMMLLFNEVVIMRDYQFNVVEMYKSWVLMEFLQGGALTDIVSQYLHAQGVIHRDIKSDSILLLSDFGFC",
+    "missing_residues": 0,
+    "resolution": 1.95,
+    "structure_ID": 4680
+  },
+  {
+    "pdb": "5y80",
+    "chain": "A",
+    "kinase_ID": 279,
+    "species": "Human",
+    "pocket": "RVLAEGGFAFVYEYALKRLAIIQEVCFMKKLSPNIVQFCSALLLTELCK_GQLVEFLKKHRQKPPIIHRDLKVENLLLLCDFGSA",
+    "missing_residues": 0,
+    "resolution": 2.5,
+    "structure_ID": 10329
+  },
+  {
+    "pdb": "5y80",
+    "chain": "A",
+    "kinase_ID": 279,
+    "species": "Human",
+    "pocket": "RVLAEGGFAFVYEYALKRLAIIQEVCFMKKLSPNIVQFCSALLLTELCK_GQLVEFLKKHRQKPPIIHRDLKVENLLLLCDFGSA",
+    "missing_residues": 0,
+    "resolution": 2.5,
+    "structure_ID": 10330
+  },
+  {
+    "pdb": "4ll5",
+    "chain": "A",
+    "kinase_ID": 160,
+    "species": "Human",
+    "pocket": "PLLGSGGFGSVYSVAIKHVRVPMEVVLLKKVSSGVIRLLDWVLILERPEVQDLFDFITEHCHNCGVLHRDIKDENILILIDFGSG",
+    "missing_residues": 0,
+    "resolution": 2,
+    "structure_ID": 2365
+  },
+  {
+    "pdb": "4ll5",
+    "chain": "A",
+    "kinase_ID": 160,
+    "species": "Human",
+    "pocket": "PLLGSGGFGSVYSVAIKHVRVPMEVVLLKKVSSGVIRLLDWVLILERPEVQDLFDFITEHCHNCGVLHRDIKDENILILIDFGSG",
+    "missing_residues": 0,
+    "resolution": 2,
+    "structure_ID": 2382
+  },
+  {
+    "pdb": "5owr",
+    "chain": "A",
+    "kinase_ID": 373,
+    "species": "Human",
+    "pocket": "GELG____GKVYKAAAKVIDYIVEIEILATCDPYIVKLLGAWIMIEFCPGGAVDAIMLEFLHSKRIIHRDLKAGNVLMLADFGVS",
+    "missing_residues": 4,
+    "resolution": 2.3,
+    "structure_ID": 8388
+  },
+  {
+    "pdb": "5owr",
+    "chain": "A",
+    "kinase_ID": 373,
+    "species": "Human",
+    "pocket": "GELG____GKVYKAAAKVIDYIVEIEILATCDPYIVKLLGAWIMIEFCPGGAVDAIMLEFLHSKRIIHRDLKAGNVLMLADFGVS",
+    "missing_residues": 4,
+    "resolution": 2.3,
+    "structure_ID": 8384
+  },
+  {
+    "pdb": "5i9y",
+    "chain": "A",
+    "kinase_ID": 410,
+    "species": "Human",
+    "pocket": "KVIGAGEFGEVYKVAIKTLDFLGEAGIMGQFSHNIIRLEGVMIITEYMENGALDKFLREYLANMNYVHRDLAARNILVVSDFGLS",
+    "missing_residues": 0,
+    "resolution": 1.23,
+    "structure_ID": 7176
+  },
+  {
+    "pdb": "5i9y",
+    "chain": "A",
+    "kinase_ID": 410,
+    "species": "Human",
+    "pocket": "KVIGAGEFGEVYKVAIKTLDFLGEAGIMGQFSHNIIRLEGVMIITEYMENGALDKFLREYLANMNYVHRDLAARNILVVSDFGLS",
+    "missing_residues": 0,
+    "resolution": 1.23,
+    "structure_ID": 7194
+  },
+  {
+    "pdb": "5vcv",
+    "chain": "A",
+    "kinase_ID": 334,
+    "species": "Human",
+    "pocket": "SRLGHGSYGEVFKYAVKRSRKLAEVGSHEKVGPCCVRLEQAYLQTELC_GPSLQQHCEAHLHSQGLVHLDVKPANIFLLGDFGLL",
+    "missing_residues": 0,
+    "resolution": 1.92,
+    "structure_ID": 8339
+  }
+]

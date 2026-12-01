@@ -1,0 +1,44 @@
+{
+  "threshold": 0.95,
+  "units": "All fractions are unitless, in [0,1]. Counts are one-based prefix lengths.",
+  "methods": {
+    "frozen": "All 1,915,452 rows were projected in blocks of 8192 onto each saved 1024 x 4096 components_ in float64, and squared projected elements were summed in float64. PCA uses its saved mean_. TruncatedSVD uses uncentered input. Fractions before the within-1024 crossing are reported to eight decimal places.",
+    "full_spectrum": "A separate full pass accumulated G = X.T @ X in float64 from binary input. eigvalsh on G gives the optimal uncentered squared singular values. eigvalsh on G - outer(c,c)/n gives the optimal centered squared singular values. Values were sorted descending. Fractions from these independent full-spectrum runs are reported to nine decimal places in percent units before conversion to unit fractions.",
+    "archived": "The serialized PCA/SVD objects used randomized decompositions. The stored singular values measure the approximate factorization. Direct frozen projections use all scored input rows against the saved axes."
+  },
+  "frozen_actual_projection": {
+    "pca_centered": {
+      "component_order": "saved encoder order",
+      "captured_sum_of_squares": 62321599.626558386,
+      "original_sum_of_squares": 78508703.60506764,
+      "capture_fraction_wrt_original": 0.7938177140213993,
+      "first_k_at_95pct_of_original": null,
+      "within_1024_first_k": 786,
+      "within_1024_fraction_before": 0.94985509,
+      "within_1024_fraction_at": 0.9501032569304709,
+      "original_fraction_at_selected_k": 0.7542087955008326
+    },
+    "svd_uncentered": {
+      "component_order": "saved encoder order",
+      "captured_sum_of_squares": 80589830.71627846,
+      "original_sum_of_squares": 96717834.0,
+      "capture_fraction_wrt_original": 0.8332468520363935,
+      "first_k_at_95pct_of_original": null,
+      "within_1024_first_k": 732,
+      "within_1024_fraction_before": 0.94983167,
+      "within_1024_fraction_at": 0.9500396435699378,
+      "original_fraction_at_selected_k": 0.7916175423144279
+    },
+    "svd_centered_variance_diagnostic": {
+      "component_order": "saved encoder order",
+      "captured_sum_of_squares": 62380704.348210596,
+      "original_sum_of_squares": 78508703.60506764,
+      "capture_fraction_wrt_original": 0.7945705569412052,
+      "first_k_at_95pct_of_original": null,
+      "within_1024_first_k": 789,
+      "within_1024_fraction_before": 0.9499258,
+      "within_1024_fraction_at": 0.9501742898998677,
+      "original_fraction_at_selected_k": 0.754980514716952
+    }
+  }
+}

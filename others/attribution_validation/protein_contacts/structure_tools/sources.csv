@@ -1,0 +1,8 @@
+resource,version_or_identifier,source,license_or_terms,citation,role
+wwPDB archive and Chemical Component Dictionary,Input mmCIF digests and author identities in inputs/structures.csv,https://www.wwpdb.org/data/ccd,CC0 1.0 (https://www.ebi.ac.uk/pdbe/about/public-data-access-statement),https://doi.org/10.1093/nar/gky949,Deposited coordinates and ligand chemistry
+KLIFS,Structure IDs and interaction-to-residue mappings in inputs/klifs,https://klifs.net/api/,KLIFS states that all data are freely available for academic and industrial use (https://klifs.net/faq.php),https://doi.org/10.1093/nar/gkaa895,Position identities and template chains
+PDBe Arpeggio,1.4.4,https://github.com/PDBeurope/arpeggio,GPL-3.0,https://doi.org/10.1016/j.jmb.2016.12.004,Native hydrogen bond and ionic and hydrophobic contacts
+Reduce,4.17.261012 (6749e64de95fd37bc552014c03a0ababba8a8ef3),https://github.com/rlabduke/reduce/tree/6749e64de95fd37bc552014c03a0ababba8a8ef3,Apache-2.0,https://doi.org/10.1006/jmbi.1998.2401,Hydrogens with -NOFLIP -HIS and reduce_wwPDB_het_dict.txt from the same commit
+PLIP,3.0.1,https://github.com/pharmai/plip,GPL-2.0-only,https://doi.org/10.1093/nar/gkab294,Parallel and T-shaped stacking using native ring geometry
+Gemmi,0.7.3,https://github.com/project-gemmi/gemmi,MPL-2.0,https://gemmi.readthedocs.io,Structure parsing and crystal author residue identifiers
+SHAP,0.49.1,https://github.com/shap/shap,MIT,https://doi.org/10.1038/s42256-019-0138-9,Native independent-tree implementation and Python TreeExplainer checks

@@ -1,0 +1,37 @@
+{
+  "best_params": {
+    "alpha": 58.82490696595193,
+    "colsample_bytree": 0.6332164996524177,
+    "gamma": 0.22263232942869327,
+    "lambda": 13.262872542229555,
+    "learning_rate": 0.01469291655173827,
+    "max_depth": 10,
+    "min_child_weight": 6,
+    "subsample": 0.8802817835684359
+  },
+  "final_rounds": 8272,
+  "best_trial": 86,
+  "best_fold_aurocs": [
+    0.9676801348250254,
+    0.968482344440312,
+    0.9685780509870668,
+    0.9679402245852877,
+    0.9678835309351119
+  ],
+  "best_fold_rounds": [
+    8596,
+    7671,
+    8157,
+    7961,
+    8976
+  ],
+  "cv_auroc": 0.9680895000179458,
+  "trial_state_counts_at_selection": {
+    "COMPLETE": 64,
+    "PRUNED": 31,
+    "RUNNING": 1
+  },
+  "trials_finished_at_selection": 95,
+  "planned_trials": 200,
+  "selection_rule": "Maximize pooled OOF AUROC among committed COMPLETE trials; lowest trial number on a tie."
+}

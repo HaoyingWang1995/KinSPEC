@@ -1,0 +1,64 @@
+{
+  "dataset": "lskiba",
+  "seed": 42,
+  "trial_count": 200,
+  "best_trial": 93,
+  "best_round": 241,
+  "best_search_params": {
+    "learning_rate": 0.05558276531530217,
+    "max_depth": 9,
+    "subsample": 0.4694824251036688,
+    "colsample_bytree": 0.39795723047279047,
+    "lambda": 5.175885049465447,
+    "alpha": 0.0015624215153806202,
+    "gamma": 1.1294272914924837,
+    "min_child_weight": 4,
+    "weighting": "fold"
+  },
+  "validation_auroc": 0.7641978420893415,
+  "final_weighting": "fold",
+  "final_scale_pos_weight": 4.498212157330155,
+  "final_params": {
+    "learning_rate": 0.05558276531530217,
+    "max_depth": 9,
+    "subsample": 0.4694824251036688,
+    "colsample_bytree": 0.39795723047279047,
+    "lambda": 5.175885049465447,
+    "alpha": 0.0015624215153806202,
+    "gamma": 1.1294272914924837,
+    "min_child_weight": 4,
+    "scale_pos_weight": 4.498212157330155,
+    "objective": "binary:logistic",
+    "eval_metric": "auc",
+    "tree_method": "hist",
+    "device": "cuda",
+    "seed": 42,
+    "nthread": 8
+  },
+  "model_sha256": "853e7430e1debb4bbc33f92b4ec66ae0dcd38c2d36e9703089e6a486e2a09de8",
+  "train_rows": 9226,
+  "train_positive": 1678,
+  "environment": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.0",
+    "scikit-learn": "1.9.0",
+    "optuna": "4.9.0",
+    "xgboost": "3.0.0",
+    "torch": "2.11.0+cu128",
+    "sqlalchemy": "2.0.51"
+  },
+  "counts": {
+    "inner_train": {
+      "rows": 8147,
+      "active": 1443,
+      "inactive": 6704,
+      "targets": 86
+    },
+    "inner_val": {
+      "rows": 1079,
+      "active": 235,
+      "inactive": 844,
+      "targets": 10
+    }
+  }
+}

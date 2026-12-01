@@ -1,0 +1,7 @@
+Selected positions,Complexes/kinases,Observations / distinct KLIFS positions,Agreement at selected sites,Agreement at remaining sites,Raw p-value,Holm corrected p-value
+Top 10 ranked by KinSPEC,39 / 31,390 / 68,46.62%,61.46%,0.000010,\
+"Any of the four types, ≤3 Å",32 / 25,60 / 13,56.52%,59.73%,0.4199,0.7951
+"Side chain involved, ≤3 Å",14 / 13,18 / 8,65.91%,59.58%,0.0635,0.1906
+"Any of the four types, ≤4 Å",39 / 31,316 / 33,72.60%,58.37%,0.00237,0.00948
+"Side chain involved, ≤4 Å",39 / 31,263 / 29,76.97%,58.32%,0.000660,0.00330
+π–π stacking,7 / 7,7 / 5,79.32%,59.55%,0.3975,0.7951

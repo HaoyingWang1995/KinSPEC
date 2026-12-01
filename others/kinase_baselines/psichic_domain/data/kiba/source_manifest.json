@@ -1,0 +1,42 @@
+{
+  "datasets": {
+    "unseen": {
+      "sha256": "0f38cac2ec1d9d77b75c7063a66b6f85d1fbbe933b6ab238cc3fb88c6d4a4fd7",
+      "rows": 3916,
+      "active": 856,
+      "targets": 8,
+      "ligands": 1929,
+      "file": "KIBA_SPECTRA_VSDS_10_50_from_merged_remove_overlap_data_t0.80_cleavage_spectra_unseen_target.csv"
+    },
+    "unseen_lude": {
+      "sha256": "da9386455e17adb0c6dad84a909897089f081d45d924c484c59924dfe8d6f15a",
+      "rows": 19608,
+      "active": 856,
+      "targets": 8,
+      "ligands": 17403,
+      "file": "KIBA_unseen_LUDe_augment_sim08.csv"
+    },
+    "seen": {
+      "sha256": "f2864fde52e8fbbf1059e57d993875405dd47a430a900ee5b3570f224adffd8b",
+      "rows": 139363,
+      "active": 49265,
+      "targets": 172,
+      "ligands": 29820,
+      "file": "KIBA_SPECTRA_VSDS_10_50_from_merged_remove_overlap_data_t0.80_cleavage_spectra_seen_target.csv"
+    },
+    "seen_lude": {
+      "sha256": "1613f496878db62c97d61707659f35f1dd3caaa61f45e27e2d33d3b1e9e1f731",
+      "rows": 1044260,
+      "active": 49265,
+      "targets": 172,
+      "ligands": 533271,
+      "file": "KIBA_seen_LUDe_augment_sim08.csv"
+    }
+  },
+  "domain_mapping_sha256": "a70d0cf03f20810e9f941b1d807e23f81d298316bbb7f49f9361c504b02aaab7",
+  "extra_graph_sha256": "cc6bc128b5498dbfe00e2a76a8e0c75a39b616d46b5bb8523288dbced1825ef1",
+  "training_graph_sha256": "7f9525e946d27ada58c6c1bc9e5923f23ca8c7aab080916a17e282b26ccc5dde",
+  "extra_graph_count": 8,
+  "domains": 180,
+  "esm": "esm2_t33_650M_UR50D"
+}

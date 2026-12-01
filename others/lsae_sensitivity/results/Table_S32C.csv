@@ -1,0 +1,10 @@
+Variant compared with original KinSPEC,AUROCraw p-value,AUROCHolm p-value,EF1%raw p-value,EF1%holm p-value,EF5%raw p-value,EF5%Holm p-value
+Sparsity off,0.2280,1.0000,0.9799,1.0000,0.9598,1.0000
+Sparsity half,0.0445,1.0000,0.1099,1.0000,0.1074,1.0000
+Sparsity double,0.0464,1.0000,0.2412,1.0000,0.8740,1.0000
+Decoder balance off,0.4671,1.0000,0.9697,1.0000,0.1762,1.0000
+Decoder balance half,0.0842,1.0000,0.5195,1.0000,0.4678,1.0000
+Decoder balance double,0.4776,1.0000,0.0353,0.8835,0.1502,1.0000
+Specialisation off,0.0125,0.3368,0.1909,1.0000,0.1199,1.0000
+Specialisation half,0.7484,1.0000,0.1514,1.0000,0.6496,1.0000
+Specialisation double,0.2150,1.0000,1.0000,1.0000,0.0163,0.4241

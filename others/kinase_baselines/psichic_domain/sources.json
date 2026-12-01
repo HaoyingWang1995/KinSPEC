@@ -1,0 +1,154 @@
+{
+  "PSICHIC": {
+    "upstream": "https://github.com/huankoh/PSICHIC",
+    "reference": "Koh et al., PSICHIC: physicochemical graph neural network for learning protein-ligand interaction fingerprints from sequence data, doi:10.1101/2023.09.17.558145",
+    "code_license": "Apache-2.0",
+    "source_identity": "0e33374eedf4ecebda9efcaa6878ffafd9f7e0f124d9e029f0e653f947a233af",
+    "archived_sources": "training/main.py, training/models and training/utils include the training-run modifications"
+  },
+  "UniProtKB": {
+    "release": "2026_04",
+    "source": "https://rest.uniprot.org/uniprotkb/",
+    "data_license": "CC BY 4.0",
+    "reference": "The UniProt Consortium, UniProt: the Universal Protein Knowledgebase, Nucleic Acids Research"
+  },
+  "original_PSICHIC": "Use model/download_model_hf.py --files PSICHIC.tar.gz from the main KinSPEC repository (model/PSICHIC).",
+  "domain_checkpoint_destination": "model/PSICHIC_domain/<band>/fold_<n>/model.pt",
+  "domain_checkpoint_sha256": "checkpoints.csv",
+  "esm": {
+    "num_graphs": 381,
+    "sha256": "7f9525e946d27ada58c6c1bc9e5923f23ca8c7aab080916a17e282b26ccc5dde",
+    "torch": "2.3.0",
+    "cuda": "11.8",
+    "model": "esm2_t33_650M_UR50D",
+    "layer": 33,
+    "weights_sha256": {
+      "esm2_t33_650M_UR50D-contact-regression.pt": "8ffe6edbd4173dc8d45c2cd5cb27d43aad77ec26b4c768200c58ae1f96693575",
+      "esm2_t33_650M_UR50D.pt": "ea9d0522b335a8778dea6535a65301f10208dece28cd5865482b0b1fc446168c"
+    }
+  },
+  "software_by_band": {
+    "band_0.10_0.50": {
+      "rdkit": "2022.09.5",
+      "torch": "2.3.0+cu118",
+      "torch-geometric": "2.6.1",
+      "torch-scatter": "2.1.2+pt23cu118",
+      "torch-sparse": "0.6.18+pt23cu118",
+      "fair-esm": "2.0.0",
+      "numpy": "1.24.1",
+      "pandas": "2.0.3",
+      "scikit-learn": "1.3.2",
+      "reprint": "0.6.0"
+    },
+    "band_0.20_0.60": {
+      "rdkit": "2024.03.5",
+      "torch": "2.3.0",
+      "torch-geometric": "2.6.1",
+      "torch-scatter": "2.1.2",
+      "torch-sparse": "0.6.18",
+      "fair-esm": "2.0.0",
+      "numpy": "1.24.4",
+      "pandas": "2.0.3",
+      "scikit-learn": "1.3.2",
+      "reprint": "0.6.0"
+    },
+    "band_0.30_0.70": {
+      "rdkit": "2024.03.5",
+      "torch": "2.3.0",
+      "torch-geometric": "2.6.1",
+      "torch-scatter": "2.1.2+pt23cu118",
+      "torch-sparse": "0.6.18+pt23cu118",
+      "fair-esm": "2.0.0",
+      "numpy": "1.24.4",
+      "pandas": "2.0.3",
+      "scikit-learn": "1.3.2",
+      "reprint": "0.6.0"
+    },
+    "band_0.40_0.80": {
+      "rdkit": "2024.03.5",
+      "torch": "2.3.0",
+      "torch-geometric": "2.6.1",
+      "torch-scatter": "2.1.2+pt23cu118",
+      "torch-sparse": "0.6.18+pt23cu118",
+      "fair-esm": "2.0.0",
+      "numpy": "1.24.4",
+      "pandas": "2.0.3",
+      "scikit-learn": "1.3.2",
+      "reprint": "0.6.0"
+    },
+    "band_0.50_0.90": {
+      "rdkit": "2024.03.5",
+      "torch": "2.3.0+cu118",
+      "torch-geometric": "2.6.1",
+      "torch-scatter": "2.1.2+pt23cu118",
+      "torch-sparse": "0.6.18+pt23cu118",
+      "fair-esm": "2.0.0",
+      "numpy": "1.24.4",
+      "pandas": "2.0.3",
+      "scikit-learn": "1.3.2",
+      "reprint": "0.6.0"
+    },
+    "band_0.60_1.00": {
+      "rdkit": "2024.03.5",
+      "torch": "2.11.0+cu128",
+      "torch-geometric": "2.6.1",
+      "torch-scatter": "2.1.2+pt211cu128",
+      "torch-sparse": "0.6.18+pt211cu128",
+      "fair-esm": "2.0.0",
+      "numpy": "1.24.4",
+      "pandas": "2.0.3",
+      "scikit-learn": "1.3.2",
+      "reprint": "0.6.0"
+    }
+  },
+  "vsds_original_pooled": {
+    "data": "Numeric mean_data and std_data inputs for Figure 2 in others/draw_figures/vsds/draw_line_chart.ipynb",
+    "kinspec_commit": "0dbeaf70f5333ae4256ca86fc8d6b9be9ad80a11",
+    "notebook_sha256": "c8f05231ecb21a41bdbf38003be58b79aa9394fdc43bcc26cc7e00ef9f023f71",
+    "independent_fold_inputs": {
+      "bands": [
+        "10-50%",
+        "20-60%",
+        "30-70%",
+        "50-90%",
+        "60-100%"
+      ],
+      "source_directory": "PSICHIC/PSICHIC-main/dataset/data_split_from_merged_true_fold",
+      "source_file_pattern": "<band>/train_valid_split/train_valid_<fold>/result_100_epoch_es/test_prediction_seed1.csv",
+      "raw_input": "data/vsds/original_scores.csv.gz",
+      "per_fold_metrics": "data/vsds/original_pooled_by_fold.csv",
+      "cohort": "49,706 rows in the original VSDS order. Pooled EF1% selects floor(0.01 times the number of pairs)."
+    },
+    "figure_only": {
+      "band": "40-80%",
+      "file": "data/vsds/original_figure2_pooled.csv",
+      "detail": "The Figure 2 notebook stores the five-model mean and population SD directly. The five matching original prediction files and fold-specific EF1% values were unavailable for this band."
+    }
+  },
+  "training_input_archive": {
+    "upstream_directory": "PSICHIC/PSICHIC-main/kinase_domain/inputs",
+    "release_files": "data/training/{unique_rows.csv.gz,fold_row_order.npz,input_sha256.json}",
+    "description": "A lossless dictionary of projected Ligand, Protein and classification_label rows, with the exact index ordering for each of the 61 training, validation and VSDS input files."
+  },
+  "vsds_original_per_target": {
+    "input": "data/vsds/original_per_target_five_fold.csv",
+    "source": "KinSPEC_review_vsds_per_target/vsds_ef10_rerun/PSICHIC_vsds_per_target.csv",
+    "unit": "Published Figures S4/S5 target-level five-fold means, reported to four decimal places. Table S26B uses the median across 34 such target estimates."
+  },
+  "vsds_domain": {
+    "source": "PSICHIC/PSICHIC-main/kinase_domain/results/correct",
+    "selection": "Each fold was selected by its completion marker and validation-selected checkpoint. Projected scores preserve original order and continuous probabilities."
+  },
+  "kiba_domain": {
+    "source": "PSICHIC/PSICHIC-main/kinase_domain/kiba/results/<condition>",
+    "inputs": "Domain scores, pooled and target-specific metrics per model. Test dataset names, checksums and counts are in data/kiba/source_manifest.json; the four input CSVs are supplied by the main dataset download."
+  },
+  "kiba_comparators": {
+    "source": "others/draw_figures/draw_KIBA_figure_LUDe/<condition>/{KinSPEC,PSICHIC}",
+    "inputs": "Original PSICHIC and KinSPEC pooled results per fold and target-level five-fold means from the main repository."
+  },
+  "domain_checkpoints": {
+    "archive_root": "PSICHIC/PSICHIC-main/kinase_domain",
+    "source_files": "The archive_path column in checkpoints.csv identifies the winning attempt for every fold. The file column gives the suggested location in the main repository model download."
+  }
+}

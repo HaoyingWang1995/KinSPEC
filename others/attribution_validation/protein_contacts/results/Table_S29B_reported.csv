@@ -1,0 +1,4 @@
+Measured/predicted activity,Complexes,≤3 Å hits / residues selected,≤3 Å expected hits,≤4 Å hits / residues selected,≤4 Å expected hits
+Active/positive,26,8/260,6.05,50/260,51.72
+Inactive/negative,5,1/50,0.71,8/50,7.80
+Inactive/positive,8,1/80,1.77,12/80,11.74

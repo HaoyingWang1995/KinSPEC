@@ -1,0 +1,52 @@
+{
+  "baseline": {
+    "sparsity_lambda": 0.3,
+    "decoder_weight_lambda": 0.001,
+    "specialization_lambda": 10.0
+  },
+  "sparse_off": {
+    "sparsity_lambda": 0.0,
+    "decoder_weight_lambda": 0.001,
+    "specialization_lambda": 10.0
+  },
+  "sparse_half": {
+    "sparsity_lambda": 0.15,
+    "decoder_weight_lambda": 0.001,
+    "specialization_lambda": 10.0
+  },
+  "sparse_double": {
+    "sparsity_lambda": 0.6,
+    "decoder_weight_lambda": 0.001,
+    "specialization_lambda": 10.0
+  },
+  "balance_off": {
+    "sparsity_lambda": 0.3,
+    "decoder_weight_lambda": 0.0,
+    "specialization_lambda": 10.0
+  },
+  "balance_half": {
+    "sparsity_lambda": 0.3,
+    "decoder_weight_lambda": 0.0005,
+    "specialization_lambda": 10.0
+  },
+  "balance_double": {
+    "sparsity_lambda": 0.3,
+    "decoder_weight_lambda": 0.002,
+    "specialization_lambda": 10.0
+  },
+  "spec_off": {
+    "sparsity_lambda": 0.3,
+    "decoder_weight_lambda": 0.001,
+    "specialization_lambda": 0.0
+  },
+  "spec_half": {
+    "sparsity_lambda": 0.3,
+    "decoder_weight_lambda": 0.001,
+    "specialization_lambda": 5.0
+  },
+  "spec_double": {
+    "sparsity_lambda": 0.3,
+    "decoder_weight_lambda": 0.001,
+    "specialization_lambda": 20.0
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "params": {
+    "objective": "binary:logistic",
+    "eval_metric": "auc",
+    "tree_method": "hist",
+    "device": "cuda",
+    "scale_pos_weight": 14,
+    "learning_rate": 0.022586518295195174,
+    "max_depth": 10,
+    "subsample": 0.8637291377742428,
+    "colsample_bytree": 0.6676572974196741,
+    "lambda": 640.1799512833429,
+    "alpha": 0.07919012406718373,
+    "gamma": 1.1490769558313774,
+    "min_child_weight": 8,
+    "nthread": 4
+  },
+  "num_boost_round": 6972,
+  "xgboost": "3.0.0",
+  "torch": "2.11.0+cu128",
+  "encoder_batch": 512,
+  "inference_batch": 8192
+}

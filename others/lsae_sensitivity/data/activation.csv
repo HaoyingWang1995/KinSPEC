@@ -1,0 +1,11 @@
+config_id,cohort,n_molecules,molecule_abs_activation_dims95_mean,molecule_abs_activation_dims95_median,zero_total_rule
+baseline,fixed ZINC22,1000000,673.975698,674.0,zero dimensions
+sparse_off,fixed ZINC22,1000000,453.41606,454.0,zero dimensions
+sparse_half,fixed ZINC22,1000000,647.383247,648.0,zero dimensions
+sparse_double,fixed ZINC22,1000000,693.947066,694.0,zero dimensions
+balance_off,fixed ZINC22,1000000,678.261406,679.0,zero dimensions
+balance_half,fixed ZINC22,1000000,674.758701,675.0,zero dimensions
+balance_double,fixed ZINC22,1000000,675.314098,676.0,zero dimensions
+spec_off,fixed ZINC22,1000000,718.906495,719.0,zero dimensions
+spec_half,fixed ZINC22,1000000,679.336303,679.0,zero dimensions
+spec_double,fixed ZINC22,1000000,660.205544,661.0,zero dimensions

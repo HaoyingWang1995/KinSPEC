@@ -1,0 +1,5 @@
+Test set,Kinases,Higher/tied/lower,Median paired difference,Two-sided Wilcoxon p-value,Holm corrected p-value
+"KIBA seen target, original",172,82 / 28 / 62,0.000,0.043,0.130
+"KIBA seen target, LUDe",172,102 / 10 / 60,0.375,6.563x10-5,0.0002625
+"KIBA unseen target, original",8,5 / 0 / 3,0.242,0.945,1
+"KIBA unseen target, LUDe",8,4 / 0 / 4,0.019,1,1

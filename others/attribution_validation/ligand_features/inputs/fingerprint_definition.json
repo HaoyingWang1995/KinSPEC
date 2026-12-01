@@ -1,0 +1,18 @@
+{
+  "rdkit": "2026.03.5",
+  "numpy": "1.26.4",
+  "morgan": {
+    "radius": 2,
+    "n_bits": 4096,
+    "chirality": false,
+    "bit_order": "RDKit bit indices",
+    "include_redundant_environments": false,
+    "atom_order": "Heavy-atom order of MolFromSmiles of raw training SMILES",
+    "native_routines": [
+      "target_molecule",
+      "atoms_for_environment",
+      "present_bits_to_atoms"
+    ]
+  },
+  "feature_inclusion": "An individual atom-set candidate must contain a whole allowed alternative. Pair and feature ID identify the endpoint."
+}
