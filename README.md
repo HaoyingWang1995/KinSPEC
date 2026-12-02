@@ -36,7 +36,8 @@ KinSPEC/
     ├── Morgan_ablation/               # Morgan training and supplementary analyses
     ├── one_hot_embedding_test/         # Amino-acid one-hot and MCA resources
     ├── pure_PSM_workflow/              # Six analysis entry points, validation, tests
-    ├── Prior_conflict_pair_analysis/   # Prior-conflict and prior-dependence analyses
+    ├── karaman_selectivity/            # Revised Karaman analyses (Figure 5, Data S15, Tables S17 and S20)
+    ├── Prior_conflict_pair_analysis/   # Archived prior-conflict analyses
     ├── M6_PSM_feature_sharing/         # Feature-sharing analysis results
     └── draw_figures/                   # VSDS, KIBA LUDe and Karaman plotting
 ```
@@ -130,7 +131,9 @@ Start Jupyter from the repository root and execute each notebook's first path-se
 
 `KinSPEC_similarity_band_training_MCA_v4.ipynb` contains only a path-setup cell; use the band-training notebook listed above. Set `band_range` (e.g. `0.10_0.50`) and `band_range_2` (`10_50`) consistently when training band models.
 
-For the prepared LTS evaluation, run [the Karaman LTS notebook](model_training/load_model_KinSPEC_karaman_selectivity_test_MCA_ready_to_use_v4.ipynb) with:
+To reproduce the revised Karaman results for Figure 5, Supplementary Data S15 and Tables S17 and S20, run [`bash others/karaman_selectivity/reproduce.sh`](others/karaman_selectivity/reproduce.sh) from the repository root. The analysis uses all 38 compounds and defines activity as Kd < 1,000 nM. The cached summaries, figures and logs in [the archived prior-conflict analysis](others/Prior_conflict_pair_analysis/) predate the Karaman label correction.
+
+The two Karaman evaluation notebooks run checkpoint inference when all required inputs are available and otherwise use the released pair scores. Set `KARAMAN_SCORE_SOURCE=checkpoints` or `KARAMAN_SCORE_SOURCE=released` to select the source explicitly. For checkpoint inference with [the LTS notebook](model_training/load_model_KinSPEC_karaman_selectivity_test_MCA_ready_to_use_v4.ipynb), use these inputs:
 
 ```text
 dataset/Karaman_Kinase_selectivity_filtered_withseq.csv
