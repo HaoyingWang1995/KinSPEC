@@ -39,7 +39,13 @@ KinSPEC/
     ├── karaman_selectivity/            # Revised Karaman analyses (Figure 5, Data S15, Tables S17 and S20)
     ├── Prior_conflict_pair_analysis/   # Archived prior-conflict analyses
     ├── M6_PSM_feature_sharing/         # Feature-sharing analysis results
-    └── draw_figures/                   # VSDS, KIBA LUDe and Karaman plotting
+    ├── draw_figures/                   # VSDS, KIBA LUDe and Karaman plotting
+    ├── screening_controls/             # Nearest-neighbour ranking, decoy probe, ligand-only ablation and band overlap
+    ├── kinase_baselines/               # Kinase-domain PSICHIC and matched MMCLKin comparisons
+    ├── molecular_representations/      # Fingerprint reconstruction and screening with alternative ligand encoders
+    ├── lsae_sensitivity/               # Sensitivity to the three LSAE regularisation weights
+    ├── attribution_validation/         # Ligand feature recovery, residue contacts and pocket conservation
+    └── M6_PSM_feature_sharing/         # PSM feature-sharing results
 ```
 
 Downloaded data belong in `dataset/`; extracted predictive weights belong in subfolders of `model/`. Interpretation and evaluation workflows create their output directories when run. `kinspec_paths.py` resolves project-relative paths for the scripts and notebooks.
@@ -218,7 +224,7 @@ python run_selectivity.py --steps guilt,strat --device cpu
 
 [others/baseline/](others/baseline/) contains KinSPEC-specific wrappers for HitScreen, MolTrans, PSICHIC, and TransformerCPI. Obtain their upstream implementations and prepare the expected embeddings before running the wrappers. The scripts expect upstream code under `external/<baseline>/`, MolTrans ESPF resources under `external/MolTrans/ESPF/`, prepared inputs under `dataset/preprocessed/<baseline>/`, and checkpoints under `model/<baseline>/`.
 
-Other folders provide raw Morgan ablation, amino-acid one-hot/MCA alternatives, prior-conflict analyses, PSM feature-sharing results, and figure scripts. Figure and comparison scripts may consume previously generated result tables. Review their input configuration before executing them.
+The [screening controls](others/screening_controls/) cover nearest-neighbour ranking, active–decoy separability, ligand-only screening and overlap between training bands. The [kinase baseline comparisons](others/kinase_baselines/) evaluate kinase-domain PSICHIC and MMCLKin. Molecular analyses compare [raw Morgan fingerprints with LSAE features](others/Morgan_ablation/), assess [fingerprint reconstruction and screening with alternative representations](others/molecular_representations/), and test [sensitivity to LSAE regularisation](others/lsae_sensitivity/). The [attribution analyses](others/attribution_validation/) compare highly ranked ligand environments with literature-defined features and examine ligand contacts and residue conservation at highly ranked kinase positions. The [Karaman analysis](others/karaman_selectivity/) provides the final selectivity and training-prior results for all 38 compounds.
 
 ## License and citation
 
